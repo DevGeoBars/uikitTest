@@ -11,7 +11,7 @@ export const TreeListClassic = () => {
   const { config } = useTreeConfig()
 
   return (
-    <div style={{display: 'flex', flexDirection: 'column'}}>
+    <div className="classic-tree-demo">
       <Button
         onClick={() => {
           console.log('classicTreeRef, 1-106',gridRef)

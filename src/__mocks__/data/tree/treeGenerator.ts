@@ -74,7 +74,7 @@ export const generateTreeProjectsIds = (): Partial<ProjectItemTreeSimple>[] => {
     const parentId = `${10 + Math.floor((i - 1) / 4) + 1}`
     result.push({
       id: `${100 + i}`,
-      guid: `${10 + i}`,
+      guid: `${100 + i}`,
       parentId: parentId,
     })
   }

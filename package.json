@@ -13,6 +13,7 @@
     "@tflex/uikit": "0.0.207",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
+    "react-resizable-panels": "4.15.0",
     "sass": "^1.101.3"
   },
   "devDependencies": {
