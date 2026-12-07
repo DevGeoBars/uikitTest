@@ -1,5 +1,6 @@
 export * from './Grid'
 export * from './GridClassic'
+export * from './GridWithColumnResizeProportionalRight'
 export * from './Tree'
 export * from './TreeClassic'
 export * from './Icon'

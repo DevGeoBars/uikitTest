@@ -116,12 +116,14 @@
 
 .showcase__preview .grid > [data-grid-scroll-container],
 .showcase__preview .tree-view-demo__content,
+.column-resize-preview,
 .progressive-grid-viewport {
   overflow: auto;
   overscroll-behavior: contain;
 }
 
 .showcase__preview .grid > [data-grid-scroll-container],
+.column-resize-preview,
 .progressive-grid-viewport {
   height: 100%;
 }

@@ -5,6 +5,7 @@ import {
   DataGrid,
   DataGridClassic,
   Dialog,
+  GridWithColumnResizeProportionalRight,
   ResizePanel,
   TreeList,
   TreeListClassic,
@@ -24,6 +25,15 @@ const examples = {
     description: 'Прокрутите таблицу до конца, чтобы добавить следующую страницу строк.',
     content: <DataGridClassic />,
   },
+  columnResizeProportionalRight: {
+    label: 'Пропорциональный ресайз колонок',
+    description: 'Потяните границу колонки. Колонки справа компенсируют изменение, сохраняя общую ширину таблицы.',
+    content: (
+      <div className="column-resize-preview">
+        <GridWithColumnResizeProportionalRight />
+      </div>
+    ),
+  },
   treeWithOnNeedLoad: {
     label: 'Дерево с догрузкой',
     description: 'Иерархическое представление проектов с загрузкой данных по запросу.',
@@ -42,7 +52,17 @@ const examples = {
   resizePanel: {
     label: 'Две панели',
     description: 'Перетащите разделитель или используйте стрелки, когда он в фокусе.',
-    content: <ResizePanel left={<p>Левая панель</p>} right={<p>Правая панель</p>} />,
+    content: <ResizePanel
+      left={
+        <div className="column-resize-preview">
+          <GridWithColumnResizeProportionalRight />
+        </div>
+      }
+      right={
+        <div className="column-resize-preview">
+          <GridWithColumnResizeProportionalRight />
+        </div>
+      } />,
   },
 }
 
