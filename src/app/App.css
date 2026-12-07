@@ -201,3 +201,7 @@
     padding-block: 8px;
   }
 }
+
+.progressive-grid-viewport {
+  scrollbar-gutter: stable;
+}

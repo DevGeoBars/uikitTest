@@ -54,9 +54,7 @@ const examples = {
     description: 'Перетащите разделитель или используйте стрелки, когда он в фокусе.',
     content: <ResizePanel
       left={
-        <div className="column-resize-preview">
-          <GridWithColumnResizeProportionalRight />
-        </div>
+        <GridWithColumnResizeProportionalRight />
       }
       right={
         <div className="column-resize-preview">

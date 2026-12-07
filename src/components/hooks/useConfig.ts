@@ -1,15 +1,18 @@
-import { useRef } from 'react'
+import type { TGridConfig } from '@tflex/uikit'
 
 import { columns, columnsTree } from '@/__mocks__'
+import type { ProjectItemSimple } from '@/models'
 
-export const useConfig = () => {
-  const config = useRef({ columns, rowHeight: 48 })
+const sharedConfig = {
+  rowHeight: 48,
+  resizeColumn: true,
+  gridWidth: 'proportionalRight',
+  defaultMinColumnWidth: 72,
+} satisfies Partial<TGridConfig<Partial<ProjectItemSimple>>>
 
-  return { config: config.current }
-}
+const gridConfig = { ...sharedConfig, columns }
+const treeConfig = { ...sharedConfig, columns: columnsTree }
 
-export const useTreeConfig = () => {
-  const config = useRef({ columns: columnsTree, rowHeight: 48 })
+export const useConfig = () => ({ config: gridConfig })
 
-  return { config: config.current }
-}
+export const useTreeConfig = () => ({ config: treeConfig })

@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tflex/uikit": "0.0.207",
+    "@tflex/uikit": "0.0.248",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-resizable-panels": "4.15.0",
